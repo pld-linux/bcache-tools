@@ -2,7 +2,7 @@ Summary:	Userspace tools for bcache
 Summary(pl.UTF-8):	Narzędzia przestrzeni użytkownika do bcache
 Name:		bcache-tools
 Version:	1.0.8
-Release:	2
+Release:	3
 License:	GPL v2
 Group:		Applications/System
 #Source0Download: https://github.com/g2p/bcache-tools/tags
